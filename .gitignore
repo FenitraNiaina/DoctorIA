@@ -1,0 +1,31 @@
+# VS Code
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+*.log
+
+# Node.js / Frontend
+node_modules/
+dist/
+build/
+.next/
+
+# Modèles IA / gros fichiers
+*.h5
+*.pkl
+*.pt
+*.pth
+*.onnx
+models/
+
+# Système
+.DS_Store
+Thumbs.db

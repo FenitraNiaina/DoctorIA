@@ -1,0 +1,33 @@
+chat_ai/
+│
+├── backend/
+│   ├── .env
+│   ├── requirements.txt
+│   └── app/
+│       ├── main.py
+│       ├── routes/
+│       │   ├── chat.py
+│       │   └── medical.py
+│       ├── services/
+│       │   ├── ai_service.py
+│       │   ├── medical_rag.py
+│       │   └── document_service.py
+│       ├── knowledge/
+│       │   ├── documents/
+│       │   │   ├── maladies/
+│       │   │   ├── symptomes/
+│       │   │   ├── medicaments/
+│       │   │   └── prevention/
+│       │   └── vector_db/
+│       └── training/
+│           ├── datasets/
+│           └── evaluation/
+│
+└── frontend/
+    └── src/
+        ├── components/
+        │   ├── Chat.jsx
+        │   ├── Message.jsx
+        │   └── InputChat.jsx
+        └── services/
+            └── ai.js

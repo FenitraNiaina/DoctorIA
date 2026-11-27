@@ -1,0 +1,25 @@
+              UTILISATEUR
+                   |
+                   v
+              React Frontend
+                   |
+                   v
+              FastAPI Backend
+                   |
+          Gestion des utilisateurs
+                   |
+          Gestion des quotas
+                   |
+          +--------+--------+
+          |                 |
+          v                 v
+   Modèle local         Gemini API
+   Embeddings           Génération
+          |                 |
+          v                 |
+       ChromaDB             |
+          |                 |
+          +--------+--------+
+                   |
+                   v
+            Réponse médicale
